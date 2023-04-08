@@ -23,9 +23,11 @@ time pixz -k /tmp/random-1Gb.bin
 ```
 output:
 ```
+pixz -k /tmp/random-1Gb.bin  404.25s user 3.03s system 881% cpu 46.192 total
 ```
 result:
 ```
+1073793312 /tmp/random-1Gb.bin.xz
 ```
 2. `brew install 7zip`
 

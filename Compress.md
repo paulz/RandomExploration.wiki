@@ -14,3 +14,16 @@ stat -f "%z %N" /tmp/random-1Gb.bin*
 
 shows size is increasing by compression
 
+## Better compression
+
+1. `brew install zpaq`
+
+```
+time zpaq a /tmp/random-1Gb /tmp/random-1Gb.bin -m5 
+```
+
+2. `brew install 7zip`
+
+```
+time 7zz a -mx9 /tmp/random-1Gb /tmp/random-1Gb.bin
+```

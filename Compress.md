@@ -16,6 +16,19 @@ shows size is increasing by compression
 
 ## Better compression
 
+1. `brew install lrzip`
+```
+time lrzip -f /tmp/random-1Gb.bin
+```
+output:
+```
+lrzip -f /tmp/random-1Gb.bin  10.19s user 1.21s system 140% cpu 8.105 total
+```
+result:
+```
+1073742121 /tmp/random-1Gb.bin.lrz
+```
+
 1. `brew install pixz`
 
 ```

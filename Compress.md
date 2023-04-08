@@ -16,18 +16,16 @@ shows size is increasing by compression
 
 ## Better compression
 
-1. `brew install zpaq`
+1. `brew install pixz`
 
 ```
-time zpaq a /tmp/random-1Gb /tmp/random-1Gb.bin -m5 
+time pixz -k /tmp/random-1Gb.bin
 ```
 output:
 ```
-zpaq a /tmp/random-1Gb /tmp/random-1Gb.bin -m5  5114.49s user 64.89s system 773% cpu 11:09.77 total
 ```
 result:
 ```
-1074370335 /tmp/random-1Gb.zpaq
 ```
 2. `brew install 7zip`
 
@@ -41,4 +39,17 @@ output:
 result:
 ```
 1073808419 /tmp/random-1Gb.7z
+```
+3. `brew install zpaq`
+
+```
+time zpaq a /tmp/random-1Gb /tmp/random-1Gb.bin -m5 
+```
+output:
+```
+zpaq a /tmp/random-1Gb /tmp/random-1Gb.bin -m5  5114.49s user 64.89s system 773% cpu 11:09.77 total
+```
+result:
+```
+1074370335 /tmp/random-1Gb.zpaq
 ```

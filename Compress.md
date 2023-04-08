@@ -21,9 +21,24 @@ shows size is increasing by compression
 ```
 time zpaq a /tmp/random-1Gb /tmp/random-1Gb.bin -m5 
 ```
-
+output:
+```
+zpaq a /tmp/random-1Gb /tmp/random-1Gb.bin -m5  5114.49s user 64.89s system 773% cpu 11:09.77 total
+```
+result:
+```
+1074370335 /tmp/random-1Gb.zpaq
+```
 2. `brew install 7zip`
 
 ```
 time 7zz a -mx9 /tmp/random-1Gb /tmp/random-1Gb.bin
+```
+output:
+```
+7zz a -mx9 /tmp/random-1Gb /tmp/random-1Gb.bin  161.31s user 1.77s system 604% cpu 26.968 total
+```
+result:
+```
+1073808419 /tmp/random-1Gb.7z
 ```
